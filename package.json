@@ -1,0 +1,45 @@
+{
+  "name": "ios-index-monitor",
+  "version": "2.0.0",
+  "description": "Zero-dependency CLI dashboard to monitor iPhone background Spotlight, Apple Intelligence & Photos indexing progress over USB.",
+  "main": "bin/cli.js",
+  "bin": {
+    "ios-index-monitor": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "monitor.js",
+    "start_monitor.bat",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js",
+    "once": "node bin/cli.js --once --plain",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ios",
+    "iphone",
+    "spotlight",
+    "indexing",
+    "dasd",
+    "usbmuxd",
+    "mediaanalysisd",
+    "apple-intelligence",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SiRan-Dev/ios-index-monitor.git"
+  },
+  "homepage": "https://github.com/SiRan-Dev/ios-index-monitor#readme",
+  "bugs": {
+    "url": "https://github.com/SiRan-Dev/ios-index-monitor/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
