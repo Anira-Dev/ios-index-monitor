@@ -33,11 +33,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SiRan-Dev/ios-index-monitor.git"
+    "url": "https://github.com/Anira-Dev/ios-index-monitor.git"
   },
-  "homepage": "https://github.com/SiRan-Dev/ios-index-monitor#readme",
+  "homepage": "https://github.com/Anira-Dev/ios-index-monitor#readme",
   "bugs": {
-    "url": "https://github.com/SiRan-Dev/ios-index-monitor/issues"
+    "url": "https://github.com/Anira-Dev/ios-index-monitor/issues"
   },
   "engines": {
     "node": ">=18.0.0"
